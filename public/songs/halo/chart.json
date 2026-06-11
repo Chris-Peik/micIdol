@@ -1,0 +1,450 @@
+{
+  "songName": "basic_pitch_transcription",
+  "totalDuration": 42.0781,
+  "notes": [
+    {
+      "time": 0.2094,
+      "duration": 0.3833,
+      "midi": 29,
+      "frequency": 43.6535
+    },
+    {
+      "time": 0.9177,
+      "duration": 0.1385,
+      "midi": 47,
+      "frequency": 123.4708
+    },
+    {
+      "time": 1.0562,
+      "duration": 0.0698,
+      "midi": 40,
+      "frequency": 82.4069
+    },
+    {
+      "time": 1.126,
+      "duration": 0.4063,
+      "midi": 28,
+      "frequency": 41.2034
+    },
+    {
+      "time": 1.7417,
+      "duration": 0.2323,
+      "midi": 28,
+      "frequency": 41.2034
+    },
+    {
+      "time": 2.0677,
+      "duration": 0.0927,
+      "midi": 40,
+      "frequency": 82.4069
+    },
+    {
+      "time": 2.1604,
+      "duration": 0.151,
+      "midi": 28,
+      "frequency": 41.2034
+    },
+    {
+      "time": 2.8802,
+      "duration": 0.3021,
+      "midi": 38,
+      "frequency": 73.4162
+    },
+    {
+      "time": 4.0656,
+      "duration": 0.2667,
+      "midi": 39,
+      "frequency": 77.7817
+    },
+    {
+      "time": 5.9469,
+      "duration": 0.1875,
+      "midi": 51,
+      "frequency": 155.5635
+    },
+    {
+      "time": 6.1344,
+      "duration": 0.7427,
+      "midi": 52,
+      "frequency": 164.8138
+    },
+    {
+      "time": 6.8771,
+      "duration": 0.1396,
+      "midi": 51,
+      "frequency": 155.5635
+    },
+    {
+      "time": 7.0167,
+      "duration": 0.5687,
+      "midi": 52,
+      "frequency": 164.8138
+    },
+    {
+      "time": 7.6667,
+      "duration": 0.4771,
+      "midi": 54,
+      "frequency": 184.9972
+    },
+    {
+      "time": 8.2948,
+      "duration": 0.4531,
+      "midi": 55,
+      "frequency": 195.9977
+    },
+    {
+      "time": 8.9104,
+      "duration": 0.3354,
+      "midi": 54,
+      "frequency": 184.9972
+    },
+    {
+      "time": 9.4552,
+      "duration": 0.525,
+      "midi": 57,
+      "frequency": 220
+    },
+    {
+      "time": 10.1531,
+      "duration": 0.3833,
+      "midi": 55,
+      "frequency": 195.9977
+    },
+    {
+      "time": 10.5365,
+      "duration": 1.1375,
+      "midi": 54,
+      "frequency": 184.9972
+    },
+    {
+      "time": 11.674,
+      "duration": 0.2458,
+      "midi": 35,
+      "frequency": 61.7354
+    },
+    {
+      "time": 11.9198,
+      "duration": 1.7521,
+      "midi": 52,
+      "frequency": 164.8138
+    },
+    {
+      "time": 14.8927,
+      "duration": 0.2094,
+      "midi": 59,
+      "frequency": 246.9417
+    },
+    {
+      "time": 15.1021,
+      "duration": 0.1625,
+      "midi": 71,
+      "frequency": 493.8833
+    },
+    {
+      "time": 15.4854,
+      "duration": 0.2198,
+      "midi": 61,
+      "frequency": 277.1826
+    },
+    {
+      "time": 15.7177,
+      "duration": 0.1979,
+      "midi": 61,
+      "frequency": 277.1826
+    },
+    {
+      "time": 15.9156,
+      "duration": 2.451,
+      "midi": 62,
+      "frequency": 293.6648
+    },
+    {
+      "time": 18.576,
+      "duration": 0.1396,
+      "midi": 69,
+      "frequency": 440
+    },
+    {
+      "time": 18.9708,
+      "duration": 0.0927,
+      "midi": 61,
+      "frequency": 277.1826
+    },
+    {
+      "time": 19.0635,
+      "duration": 0.0813,
+      "midi": 73,
+      "frequency": 554.3653
+    },
+    {
+      "time": 19.1448,
+      "duration": 0.6385,
+      "midi": 61,
+      "frequency": 277.1826
+    },
+    {
+      "time": 19.8177,
+      "duration": 0.0719,
+      "midi": 71,
+      "frequency": 493.8833
+    },
+    {
+      "time": 19.8896,
+      "duration": 0.3365,
+      "midi": 59,
+      "frequency": 246.9417
+    },
+    {
+      "time": 20.226,
+      "duration": 0.0583,
+      "midi": 66,
+      "frequency": 369.9944
+    },
+    {
+      "time": 20.2844,
+      "duration": 0.2083,
+      "midi": 71,
+      "frequency": 493.8833
+    },
+    {
+      "time": 20.4927,
+      "duration": 0.2906,
+      "midi": 59,
+      "frequency": 246.9417
+    },
+    {
+      "time": 20.7833,
+      "duration": 0.1156,
+      "midi": 71,
+      "frequency": 493.8833
+    },
+    {
+      "time": 20.899,
+      "duration": 0.2552,
+      "midi": 59,
+      "frequency": 246.9417
+    },
+    {
+      "time": 22.3521,
+      "duration": 0.324,
+      "midi": 47,
+      "frequency": 123.4708
+    },
+    {
+      "time": 22.7583,
+      "duration": 0.151,
+      "midi": 49,
+      "frequency": 138.5913
+    },
+    {
+      "time": 22.9094,
+      "duration": 0.4052,
+      "midi": 50,
+      "frequency": 146.8324
+    },
+    {
+      "time": 23.4542,
+      "duration": 0.3479,
+      "midi": 52,
+      "frequency": 164.8138
+    },
+    {
+      "time": 23.9438,
+      "duration": 0.2208,
+      "midi": 67,
+      "frequency": 391.9954
+    },
+    {
+      "time": 24.1646,
+      "duration": 0.3719,
+      "midi": 55,
+      "frequency": 195.9977
+    },
+    {
+      "time": 24.5594,
+      "duration": 0.2312,
+      "midi": 69,
+      "frequency": 440
+    },
+    {
+      "time": 24.7906,
+      "duration": 0.0698,
+      "midi": 57,
+      "frequency": 220
+    },
+    {
+      "time": 24.8604,
+      "duration": 0.1052,
+      "midi": 69,
+      "frequency": 440
+    },
+    {
+      "time": 25,
+      "duration": 0.3708,
+      "midi": 69,
+      "frequency": 440
+    },
+    {
+      "time": 25.8958,
+      "duration": 0.6604,
+      "midi": 66,
+      "frequency": 369.9944
+    },
+    {
+      "time": 26.9865,
+      "duration": 0.499,
+      "midi": 52,
+      "frequency": 164.8138
+    },
+    {
+      "time": 27.4854,
+      "duration": 0.2677,
+      "midi": 71,
+      "frequency": 493.8833
+    },
+    {
+      "time": 27.776,
+      "duration": 0.3146,
+      "midi": 67,
+      "frequency": 391.9954
+    },
+    {
+      "time": 28.0906,
+      "duration": 0.2208,
+      "midi": 82,
+      "frequency": 932.3275
+    },
+    {
+      "time": 28.3115,
+      "duration": 0.4646,
+      "midi": 54,
+      "frequency": 184.9972
+    },
+    {
+      "time": 28.776,
+      "duration": 0.1625,
+      "midi": 52,
+      "frequency": 164.8138
+    },
+    {
+      "time": 28.95,
+      "duration": 0.2667,
+      "midi": 71,
+      "frequency": 493.8833
+    },
+    {
+      "time": 29.2979,
+      "duration": 0.1396,
+      "midi": 71,
+      "frequency": 493.8833
+    },
+    {
+      "time": 29.449,
+      "duration": 0.349,
+      "midi": 54,
+      "frequency": 184.9972
+    },
+    {
+      "time": 29.7979,
+      "duration": 0.1875,
+      "midi": 66,
+      "frequency": 369.9944
+    },
+    {
+      "time": 30.1469,
+      "duration": 0.7198,
+      "midi": 50,
+      "frequency": 146.8324
+    },
+    {
+      "time": 31.25,
+      "duration": 0.5938,
+      "midi": 50,
+      "frequency": 146.8324
+    },
+    {
+      "time": 31.8438,
+      "duration": 1.7646,
+      "midi": 52,
+      "frequency": 164.8138
+    },
+    {
+      "time": 33.6083,
+      "duration": 0.1396,
+      "midi": 64,
+      "frequency": 329.6276
+    },
+    {
+      "time": 33.8417,
+      "duration": 0.8479,
+      "midi": 52,
+      "frequency": 164.8138
+    },
+    {
+      "time": 34.6896,
+      "duration": 0.1854,
+      "midi": 64,
+      "frequency": 329.6276
+    },
+    {
+      "time": 36.8729,
+      "duration": 0.4292,
+      "midi": 31,
+      "frequency": 48.9994
+    },
+    {
+      "time": 37.4417,
+      "duration": 0.2781,
+      "midi": 30,
+      "frequency": 46.2493
+    },
+    {
+      "time": 37.7323,
+      "duration": 0.3031,
+      "midi": 29,
+      "frequency": 43.6535
+    },
+    {
+      "time": 38.1167,
+      "duration": 0.1396,
+      "midi": 30,
+      "frequency": 46.2493
+    },
+    {
+      "time": 39.7896,
+      "duration": 0.2208,
+      "midi": 52,
+      "frequency": 164.8138
+    },
+    {
+      "time": 40.0104,
+      "duration": 0.0813,
+      "midi": 30,
+      "frequency": 46.2493
+    },
+    {
+      "time": 40.0917,
+      "duration": 0.2094,
+      "midi": 24,
+      "frequency": 32.7032
+    },
+    {
+      "time": 40.301,
+      "duration": 0.2323,
+      "midi": 31,
+      "frequency": 48.9994
+    },
+    {
+      "time": 40.626,
+      "duration": 0.174,
+      "midi": 36,
+      "frequency": 65.4064
+    },
+    {
+      "time": 41.9156,
+      "duration": 0.1625,
+      "midi": 54,
+      "frequency": 184.9972
+    }
+  ]
+}
